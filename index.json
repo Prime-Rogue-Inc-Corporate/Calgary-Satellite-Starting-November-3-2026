@@ -1450,6 +1450,27 @@
    ]
   },
   {
+   "pass_id": "L9_20261201T1836",
+   "sensor": "landsat",
+   "family": "landsat",
+   "platform": "landsat-9",
+   "datetime": "2026-12-01T18:36:05.279742Z",
+   "relative_orbit": "",
+   "status": "skipped",
+   "reason": "coverage/cloud",
+   "stats": {
+    "aoi_coverage": 0.0241,
+    "clear_fraction": 0.0,
+    "water_fraction": 0.0,
+    "cloud_fraction": 1.0,
+    "snow_fraction": 0.0,
+    "usable_fraction": 0.0
+   },
+   "source_items": [
+    "LC09_L2SP_043024_20261201_02_T1"
+   ]
+  },
+  {
    "pass_id": "S2B_20261201T1850",
    "sensor": "sentinel-2",
    "family": "sentinel-2",
@@ -1471,8 +1492,30 @@
     "S2B_11UQS_20261201_0_L2A",
     "S2B_12UUB_20261201_0_L2A"
    ]
+  },
+  {
+   "pass_id": "S2C_20261203T1840",
+   "sensor": "sentinel-2",
+   "family": "sentinel-2",
+   "platform": "sentinel-2c",
+   "datetime": "2026-12-03T18:40:09.653000Z",
+   "relative_orbit": 27,
+   "status": "skipped",
+   "reason": "coverage/cloud",
+   "stats": {
+    "aoi_coverage": 0.3261,
+    "clear_fraction": 0.0005,
+    "water_fraction": 0.0,
+    "cloud_fraction": 0.9992,
+    "snow_fraction": 0.0003,
+    "usable_fraction": 0.0005
+   },
+   "source_items": [
+    "S2C_11UQS_20261203_0_L2A",
+    "S2C_12UUB_20261203_0_L2A"
+   ]
   }
  ],
- "updated": "2026-12-03T09:12:55+00:00",
+ "updated": "2026-12-03T22:20:50+00:00",
  "archive_size_mb": 107
 }
